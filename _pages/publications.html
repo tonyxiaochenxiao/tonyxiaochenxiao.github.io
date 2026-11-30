@@ -40,6 +40,21 @@ author_profile: true
     <p>Joint with Baris Coskunuzer (The University of Texas at Dallas), Kenneth McCabe (Northeastern University), and Jose A. Perea (Northeastern University).<br>
     In preparation. Target: ACM ICMR 2027.<br>
     <span itemprop="description">We develop a method for identifying recurring melodic motifs in symbolic music under transposition, rhythmic variation, and ornamentation, using persistent homology of multiscale phrase-recurrence structures to separate genuine repetitions from accidental similarities; benchmarked on BPS-Motif (Beethoven piano sonatas).</span></p>
+
+    <div style="display: flex; flex-wrap: wrap; gap: 24px; justify-content: center; margin-top: 12px;">
+      <figure style="flex: 1 1 300px; max-width: 48%; min-width: 280px; margin: 0;">
+        <img src="/images/motif_isomap.png" alt="Isomap embedding of sliding windows, colored by motif" style="width: 100%; height: auto; border-radius: 6px;">
+        <figcaption style="font-size: 0.9rem; margin-top: 6px;">Figure 1: Motif discovery in a time series: the Isomap embedding of its sliding windows is approximately a wedge of circles, with one cycle per motif (colored), joined at the background noise (gray).</figcaption>
+      </figure>
+      <figure style="flex: 1 1 300px; max-width: 48%; min-width: 280px; margin: 0;">
+        <img src="/images/motif_strata.png" alt="Strata C_1 to C_5 of the sliding-window embedding" style="width: 100%; height: auto; border-radius: 6px;">
+        <figcaption style="font-size: 0.9rem; margin-top: 6px;">Figure 2: Stratification of the same embedding: from its H<sub>1</sub> persistent homology and toroidal fitting, the windows separate into strata C<sub>1</sub>–C<sub>5</sub>, one per detected cycle (number of windows in parentheses).</figcaption>
+      </figure>
+      <figure style="flex: 1 1 100%; margin: 0;">
+        <img src="/images/motif_discovery_result.png" alt="Discovered motif occurrences compared with benchmark annotations" style="width: 100%; height: auto; border-radius: 6px;">
+        <figcaption style="font-size: 0.9rem; margin-top: 6px;">Figure 3: Motif discovery result on the same time series. Thick colored lines mark the windows covered by each stratum, and colored boxes mark the occurrences selected from it; background shading shows the ground-truth occurrences in the benchmark.</figcaption>
+      </figure>
+    </div>
   </article>
 </div>
 
